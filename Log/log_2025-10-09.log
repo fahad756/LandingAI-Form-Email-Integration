@@ -1,0 +1,17 @@
+2025-10-09 11:27:02,190 - INFO - --- Starting email processing and HubSpot integration ---
+2025-10-09 11:27:02,198 - ERROR - Failed to read emails: [Errno 11001] getaddrinfo failed
+2025-10-09 11:27:02,201 - ERROR - Failed to retrieve emails: [Errno 11001] getaddrinfo failed
+2025-10-09 11:29:03,255 - INFO - --- Starting email processing and HubSpot integration ---
+2025-10-09 11:29:15,294 - ERROR - Failed to read emails: [Errno 11001] getaddrinfo failed
+2025-10-09 11:29:15,295 - ERROR - Failed to retrieve emails: [Errno 11001] getaddrinfo failed
+2025-10-09 11:31:44,337 - INFO - --- Starting email processing and HubSpot integration ---
+2025-10-09 11:31:46,339 - INFO - Found 1 new customer leads to process.
+2025-10-09 11:31:46,340 - INFO - Processing lead for: gary@dewart.com.au
+2025-10-09 11:31:46,340 - INFO - STEP 1: Attempting to find contact by email: gary@dewart.com.au
+2025-10-09 11:31:47,810 - INFO - SUCCESS: Found contact with ID: 201986910680
+2025-10-09 11:31:47,810 - INFO - STEP 2: Checking for existing deals for contact ID: 201986910680
+2025-10-09 11:31:48,955 - INFO - Skipping deal creation. A matching deal (ID: 159644106172) already exists for gary@dewart.com.au.
+2025-10-09 11:31:48,957 - INFO - Skipping deal creation. A matching deal already exists for gary@dewart.com.au.
+2025-10-09 11:31:48,957 - INFO - --- Process Complete ---
+2025-10-09 11:31:48,957 - INFO - Successfully created deals: 1
+2025-10-09 11:31:48,957 - INFO - Failed attempts: 0

@@ -1,0 +1,20 @@
+2025-10-14 04:40:45,997 - INFO - --- Starting email processing and HubSpot integration ---
+2025-10-14 04:40:47,930 - INFO - Found 1 new customer leads to process.
+2025-10-14 04:40:47,931 - INFO - Processing lead for: testrecord@test.com
+2025-10-14 04:40:47,932 - INFO - STEP 1: Attempting to find contact by email using Search API: testrecord@test.com
+2025-10-14 04:40:49,579 - INFO - SUCCESS: Found contact with ID: 209935160807
+2025-10-14 04:40:49,579 - INFO - Skipping contact testrecord@test.com: Source is a desktop submission.
+2025-10-14 04:40:49,580 - INFO - Skipping contact testrecord@test.com: Source is a desktop submission.
+2025-10-14 04:40:49,580 - INFO - --- Process Complete ---
+2025-10-14 04:40:49,581 - INFO - Successfully created deals: 1
+2025-10-14 04:40:49,581 - INFO - Failed attempts: 0
+2025-10-14 04:49:34,267 - INFO - --- Starting email processing and HubSpot integration ---
+2025-10-14 04:49:35,973 - INFO - Found 1 new customer leads to process.
+2025-10-14 04:49:35,974 - INFO - Processing lead for: testrecord@test.com
+2025-10-14 04:49:35,974 - INFO - STEP 1: Attempting to find contact by email using Search API: testrecord@test.com
+2025-10-14 04:49:37,257 - INFO - SUCCESS: Found contact with ID: 209935160807
+2025-10-14 04:49:37,258 - INFO - Skipping contact testrecord@test.com: Source is a desktop submission.
+2025-10-14 04:49:37,259 - INFO - Skipping contact testrecord@test.com: Source is a desktop submission.
+2025-10-14 04:49:37,259 - INFO - --- Process Complete ---
+2025-10-14 04:49:37,259 - INFO - Successfully created deals: 1
+2025-10-14 04:49:37,260 - INFO - Failed attempts: 0
